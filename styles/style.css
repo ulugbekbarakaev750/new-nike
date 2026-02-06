@@ -1,0 +1,513 @@
+@import 'fonts.css';
+@import 'media.css';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #EBEBEB;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header__content {
+    background: url(../images/bg.jpg) no-repeat center/cover;
+    height: 565px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 280px;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    height: 36px;
+}
+
+.header__logo-img {
+    width: 100px;
+}
+
+.header__link {
+    display: block;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    padding: 23px;
+    transition: 0.3s;
+}
+
+.header__link:hover {
+    color: #D47300;
+    background: #fff;
+}
+
+.header__nav {
+    background: #322E41;
+}
+
+.header__list {
+    display: flex;
+}
+
+.container {
+    max-width: 1150px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.header__nav > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__text-container {
+    text-align: center;
+    width: 100%;
+    max-width: 1150px;
+    padding: 0 20px;
+    margin: auto;
+}
+
+.header__title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+    color: #fff;
+    margin-left: 250px;
+}
+
+.header__text {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #fff;
+    margin-left: 200px;
+}
+
+.header__text > span {
+    font-weight: 700;
+}
+
+.header__news {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    width: 100%;
+}
+
+.header__news-text {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: black;
+    background: #9A98EA;
+    border: none;
+    border-radius: 4px;
+    padding: 15px 40px;
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+}
+
+.sneakers {
+    padding: 50px 0;
+}
+
+.sneakers__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.sneakers__item {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.sneakers__image {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.sneakers__title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    margin: 20px 0 15px;
+}
+
+.sneakers__text {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.sneakers__button {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #DFC900;
+    background: #000;
+    border: none;
+    border-radius: 5px;
+    padding: 15px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.sneakers__button_yellow {
+    background: #DFC900;
+    color: #000;
+}
+
+.main__news {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    width: 100%;
+}
+
+.main__news-text {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: black;
+    background: #9A98EA;
+    border: none;
+    border-radius: 4px;
+    padding: 15px 40px;
+    cursor: pointer;
+    display: block;
+    text-align: center;
+}
+
+.vapormax {
+    padding: 60px 0;
+}
+
+.vapormax__row {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.vapormax__info {
+    flex: 1;
+}
+
+.vapormax__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.vapormax__title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.vapormax__price {
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+}
+
+.vapormax__text {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 27px;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.vapormax__buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.vapormax__btn {
+    width: 200px;
+    padding: 15px;
+    background: #DFC900;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.vapormax__btn:hover {
+    background: #000;
+    color: #DFC900;
+}
+
+.vapormax__images {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nike4 {
+    width: 705px;
+    height: 339px;
+    border-radius: 5px;
+}
+
+.vapormax__thumbs {
+    display: flex;
+    gap: 15px;
+}
+
+.nike5, .nike6 {
+    width: 345px;
+    height: 160px;
+}
+
+.shop {
+    padding: 50px 0;
+    background: white;
+}
+
+.shop__list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.shop__item {
+    border: 1px solid white;
+    width: 330px;
+    height: 441px;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+}
+
+.shop__img-box {
+    width: 100%;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.shop__image {
+    max-width: 90%;
+    height: auto;
+}
+
+.shop__info {
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.shop__title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.shop__text {
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    color: #888;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    height: 60px;
+    overflow: hidden;
+}
+
+.shop__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.shop__button {
+    background: #DFC900;
+    color: #000;
+    border: none;
+    padding: 10px 0;
+    width: 120px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.shop__button:hover {
+    background: #000;
+    color: #DFC900;
+}
+
+.shop__price {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: #000;
+}
+
+.promo {
+    background: url('../images/bg1.jpg') no-repeat center/cover;
+    height: 500px;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 50px;
+}
+
+.promo__content {
+    background: rgba(196, 161, 129, 0.7);
+    padding: 20px 60px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 4px;
+}
+
+.promo__title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.promo__subtitle {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #fff;
+    white-space: nowrap;
+}
+
+.express {
+    padding: 60px 0;
+    background: #EBEBEB;
+}
+
+.express__header {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.express__main-title {
+    font-family: 'Roboto', sans-serif;
+    font-size: 24px;
+    border: 2px solid #000;
+    padding: 10px 25px;
+}
+
+.express__grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.express__item {
+    position: relative;
+    width: 380px;
+    height: 500px;
+    overflow: hidden;
+}
+
+.express__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.express__item::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+}
+
+.express__title {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    right: 20px;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.footer {
+    background: #322E41;
+    padding: 40px 0;
+}
+
+.footer__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer__logo {
+    width: 120px;
+}
+
+.footer__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer__link {
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+.footer__link:hover, .footer__link.active {
+    color: #DFC900;
+}
